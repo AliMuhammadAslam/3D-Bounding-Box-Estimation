@@ -26,6 +26,7 @@ or simply on command line:
 
 from sys import argv as cmdLineArgs
 from xml.etree.ElementTree import ElementTree
+import itertools
 import numpy as np
 from warnings import warn
 

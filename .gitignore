@@ -1,6 +1,23 @@
-.vscode/
-.ipynb_checkpoints/
+# model weights (too large for GitHub)
+weights.hdf5
+*.hdf5
+*.h5
 
+# dataset images (too large for GitHub - 1.6 GB total)
+training/image_2/
+testing/image/
+
+# generated at runtime
+dims_avg.json
+testing/bbox_3d/
+Predictions/
+PredictionVideo/
+Video/
 logs/
+__pycache__/
+*.pyc
+*.pyo
 
+# OS
 .DS_Store
+Thumbs.db
